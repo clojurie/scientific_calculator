@@ -1,0 +1,35 @@
+@import "tailwindcss";
+@import "./styles.css";
+
+:root {
+  /* 默认暗色主题 */
+  --color-background: #0f172a;
+  --color-surface: #1e293b;
+  --color-surface-secondary: #334155;
+  --color-text: #ffffff;
+  --color-text-secondary: #94a3b8;
+  --color-button-primary: #396bd3;
+  --color-button-secondary: #435f89;
+  --color-button-danger: #ef4444;
+  --color-button-success: #10b981;
+}
+
+.light-theme {
+  --color-background: #ffffff;
+  --color-surface: #f8fafc;
+  --color-surface-secondary: #e2e8f0;
+  --color-text: #1e293b;
+  --color-text-secondary: #64748b;
+  --color-button-primary: #396bd3;
+  --color-button-secondary: #435f89;
+  --color-button-danger: #ef4444;
+  --color-button-success: #10b981;
+}
+
+@layer base {
+  body {
+    background-color: var(--color-background);
+    color: var(--color-text);
+    transition: background-color 0.3s ease, color 0.3s ease;
+  }
+}

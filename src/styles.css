@@ -1,0 +1,72 @@
+/* 按钮样式 */
+.calc-button {
+  padding: 8px 12px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  outline: none;
+  color: white;
+}
+
+.calc-button:hover {
+  opacity: 0.9;
+  transform: translateY(-1px);
+}
+
+.calc-button:active {
+  transform: translateY(0);
+}
+
+.calc-button-primary {
+  background-color: var(--color-button-primary);
+}
+
+.calc-button-secondary {
+  background-color: var(--color-button-secondary);
+}
+
+.calc-button-danger {
+  background-color: var(--color-button-danger);
+}
+
+.calc-button-success {
+  background-color: var(--color-button-success);
+}
+
+.calc-button:active {
+  transform: scale(0.95);
+}
+
+.calc-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* 通用样式 */
+.text-primary {
+  color: var(--color-text);
+}
+
+.text-secondary {
+  color: var(--color-text-secondary);
+}
+
+.bg-primary {
+  background-color: var(--color-background);
+}
+
+.bg-surface {
+  background-color: var(--color-surface);
+}
+
+.bg-surface-secondary {
+  background-color: var(--color-surface-secondary);
+}
+
+/* 过渡动画 */
+.transition-colors {
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
